@@ -1,1 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Página Web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Encabezado */
+    header {
+      background-color: #111827;
+      color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: #d1d5db;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* Contenido Principal */
+    main {
+      flex: 1;
+      max-width: 1100px;
+      width: 100%;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Sección con Foto */
+    .hero {
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      margin-bottom: 2.5rem;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-caption {
+      padding: 1.5rem;
+    }
+
+    .hero-caption h2 {
+      font-size: 1.75rem;
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+
+    .hero-caption p {
+      color: #4b5563;
+    }
+
+    /* Sección de Contenido y Tarjetas */
+    .content-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .content-section h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: #111827;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .card h4 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: #2563eb;
+    }
+
+    .card p {
+      color: #4b5563;
+      font-size: 0.95rem;
+    }
+
+    /* Pie de Página */
+    footer {
+      background-color: #111827;
+      color: #9ca3af;
+      padding: 2.5rem 2rem 1.5rem;
+      margin-top: auto;
+    }
+
+    .footer-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #374151;
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+      font-size: 1.05rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    .footer-col a {
+      color: #9ca3af;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 1.25rem;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>MiSitioWeb</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#contenido">Contenido</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main id="inicio">
+    <!-- Foto Principal -->
+    <figure class="hero">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Espacio de trabajo con laptop y código" />
+      <figcaption class="hero-caption">
+        <h2>Bienvenido a nuestro espacio digital</h2>
+        <p>Una estructura web limpia, moderna y adaptable a cualquier pantalla, lista para personalizar con tu propio contenido.</p>
+      </figcaption>
+    </figure>
+
+    <!-- Sección de Contenido -->
+    <section class="content-section" id="contenido">
+      <h3>Sobre el proyecto</h3>
+      <p>
+        Este diseño utiliza etiquetas semánticas de HTML5 para organizar la información de forma clara y accesible. Puedes reemplazar la imagen superior, modificar los textos y ajustar los colores desde la etiqueta <code>&lt;style&gt;</code> según tus necesidades.
+      </p>
+
+      <div class="cards-grid">
+        <article class="card">
+          <h4>Estructura Semántica</h4>
+          <p>Uso correcto de <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> y <code>&lt;footer&gt;</code> para mejorar el SEO y la accesibilidad.</p>
+        </article>
+        <article class="card">
+          <h4>Diseño Responsivo</h4>
+          <p>Adaptación automática a computadoras, tabletas y teléfonos móviles mediante Flexbox y CSS Grid.</p>
+        </article>
+        <article class="card">
+          <h4>Fácil de Personalizar</h4>
+          <p>Todo el código está contenido en un solo archivo listo para guardar como <code>index.html</code> y abrir en tu navegador.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer id="contacto">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>MiSitioWeb</h4>
+        <p>Construyendo experiencias web claras, rápidas y funcionales.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Enlaces Rápidos</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#contenido">Sobre el proyecto</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>Correo: contacto@misitioweb.com</li>
+          <li>Teléfono: +57 300 000 0000</li>
+          <li>Ubicación: Cali, Colombia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MiSitioWeb. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
 
